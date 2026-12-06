@@ -56,7 +56,7 @@ fun clean() = File("data")
             .apply {
                 put(
                     "img",
-                    "https://raw.githubusercontent.com/VGM-Apex/ccf-data/main/image/${getString("id")}.jpg"
+                    "https://raw.githubusercontent.com/VGM-Apex/ccf-data/refs/heads/master/image/${getString("id")}.jpg"
                 )
             }
             .also { println("\r${it.getString("id")} cleaned") }
